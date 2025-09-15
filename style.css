@@ -1,0 +1,76 @@
+
+
+img{
+    width: 200px;
+    height: 200px;
+}
+button{
+    background-color: rgb(7, 168, 7);
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    color: white;
+    font-size: 19px;
+    border: none;
+}
+h4{
+    color:  rgb(7, 168, 7);
+    font-size: 20px;
+}
+
+.car{
+    width: 350px;
+    height: 680px;
+   border-radius: 20px;
+    
+    text-align: center;
+    box-shadow: 3px 7px 3px rgb(133, 133, 133);
+}
+
+
+.car2{
+    display: flex;
+  
+    justify-content: space-around;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
